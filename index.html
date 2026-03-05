@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พอร์ตโฟลิโอ - กฤตธี ไชยแก้ว</title>
+    <!-- โหลด Tailwind CSS ผ่าน CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลด Lucide Icons สำหรับไอคอนต่างๆ -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- กำหนดฟอนต์เริ่มต้น -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+
+    <!-- ส่วนหัว (Hero Section) -->
+    <header class="relative bg-white pt-20 pb-16 lg:pt-32 lg:pb-24 overflow-hidden border-b border-slate-200">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-br from-indigo-50 to-blue-50 opacity-90"></div>
+            <!-- ลวดลายตกแต่งพื้นหลัง -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-blue-100 blur-3xl opacity-50"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-indigo-100 blur-3xl opacity-50"></div>
+        </div>
+
+        <div class="container mx-auto px-4 md:px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+                <!-- รูปโปรไฟล์ -->
+                <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 relative">
+                    <div class="absolute inset-0 bg-indigo-500 rounded-full animate-pulse blur-md opacity-20"></div>
+                    <img 
+                        src="https://lh3.googleusercontent.com/a/ACg8ocLwmCkCXR2vgRuLZNdNidybBk0CC96u-mJYLzkzImvTxHVUEi-t=s288-c-no" 
+                        alt="Profile" 
+                        class="w-full h-full object-cover rounded-full border-4 border-white shadow-xl relative z-10"
+                    >
+                </div>
+
+                <!-- ข้อความแนะนำตัว -->
+                <div class="text-center md:text-left flex-1">
+                    <span class="inline-block py-1 px-3 rounded-full bg-indigo-100 text-indigo-700 text-sm font-semibold mb-4">
+                        นักเรียน / นักศึกษา / นักพัฒนา
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-4 tracking-tight">
+                        สวัสดี! ฉันชื่อ <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500">อินทรีย์</span>
+                    </h1>
+                    <h2 class="text-xl md:text-2xl text-slate-600 mb-6 font-medium">
+                        กฤตธี ไชยแก้ว
+                    </h2>
+                    <p class="text-slate-600 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto md:mx-0">
+                        สวัสดีครับ ฉันเป็นคนที่มีความมุ่งมั่นและสนใจในการเรียนรู้สิ่งใหม่ๆ ตลอดเวลา ชอบการแก้ปัญหาและสร้างสรรค์ผลงานที่มีประโยชน์ หวังว่าพอร์ตโฟลิโอหน้านี้จะทำให้คุณรู้จักตัวตนและความสามารถของฉันมากขึ้นครับ
+                    </p>
+                    
+                    <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
+                        <a href="#contact" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg shadow-md transition-colors flex items-center gap-2">
+                            <i data-lucide="mail" class="w-5 h-5"></i> ติดต่อฉัน
+                        </a>
+                        <a href="#portfolio" class="px-6 py-3 bg-white hover:bg-slate-50 text-slate-700 font-medium rounded-lg shadow-sm border border-slate-200 transition-colors flex items-center gap-2">
+                            <i data-lucide="briefcase" class="w-5 h-5"></i> ดูผลงาน
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ลูกศรเลื่อนลง -->
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 animate-bounce hidden md:block text-slate-400">
+            <i data-lucide="chevron-down" class="w-6 h-6"></i>
+        </div>
+    </header>
+
+    <!-- ส่วนการศึกษาและเกรดเฉลี่ย -->
+    <section id="education" class="py-16 md:py-24 bg-white relative">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col items-center text-center mb-12">
+                <div class="p-3 bg-blue-100 text-blue-600 rounded-full mb-4">
+                    <i data-lucide="graduation-cap" class="w-8 h-8"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">ประวัติการศึกษา</h2>
+                <div class="w-20 h-1 bg-blue-500 rounded-full mt-4"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-slate-50 rounded-2xl p-8 md:p-12 shadow-sm border border-slate-100 text-center">
+                <h3 class="text-2xl font-bold text-slate-800 mb-2">สายการเรียนวิทย์-คณิต / คณะวิศวกรรมศาสตร์ มหาวิทยาลัย...</h3>
+                <p class="text-slate-500 mb-8">กำลังศึกษาอยู่ / สำเร็จการศึกษา</p>
+                
+                <div class="inline-block bg-white p-6 rounded-xl shadow-md border border-slate-100">
+                    <p class="text-slate-500 text-sm font-semibold uppercase tracking-wider mb-1">เกรดเฉลี่ยสะสม (GPAX)</p>
+                    <p class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
+                        10.00
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนผลงาน (Portfolio) -->
+    <section id="portfolio" class="py-16 md:py-24 bg-slate-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col items-center text-center mb-16">
+                <div class="p-3 bg-indigo-100 text-indigo-600 rounded-full mb-4">
+                    <i data-lucide="briefcase" class="w-8 h-8"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">ผลงานที่โดดเด่น</h2>
+                <div class="w-20 h-1 bg-indigo-500 rounded-full mt-4"></div>
+                <p class="mt-4 text-slate-600 max-w-2xl">รวมผลงานและโปรเจกต์ต่างๆ ที่ฉันได้มีส่วนร่วมในการจัดทำ</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- ผลงานที่ 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 transform hover:-translate-y-1">
+                    <div class="aspect-w-16 aspect-h-10 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-slate-900 opacity-0 group-hover:opacity-10 transition-opacity z-10"></div>
+                        <img 
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc6bNBfS7tsb3GhzyLYCXe40Ml6FTc8OoKzg&s" 
+                            alt="เวฟอวตาล" 
+                            class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-indigo-600 transition-colors"เวฟอวตาล</h3>
+                        <p class="text-slate-600 line-clamp-3">เวฟอวตาล</p>
+                    </div>
+                </div>
+
+                <!-- ผลงานที่ 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 transform hover:-translate-y-1">
+                    <div class="aspect-w-16 aspect-h-10 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-slate-900 opacity-0 group-hover:opacity-10 transition-opacity z-10"></div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1512314889357-e157c22f938d?auto=format&fit=crop&q=80&w=600&h=400" 
+                            alt="แอปพลิเคชันจัดการเวลา" 
+                            class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-indigo-600 transition-colors">แอปพลิเคชันจัดการเวลา</h3>
+                        <p class="text-slate-600 line-clamp-3">แอปพลิเคชันที่ช่วยให้นักเรียนสามารถจัดการเวลาอ่านหนังสือได้ดีขึ้น</p>
+                    </div>
+                </div>
+
+                <!-- ผลงานที่ 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 transform hover:-translate-y-1">
+                    <div class="aspect-w-16 aspect-h-10 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-slate-900 opacity-0 group-hover:opacity-10 transition-opacity z-10"></div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=600&h=400" 
+                            alt="งานออกแบบกราฟิก" 
+                            class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2 group-hover:text-indigo-600 transition-colors">งานออกแบบกราฟิก</h3>
+                        <p class="text-slate-600 line-clamp-3">ผลงานออกแบบโปสเตอร์และสื่อสิ่งพิมพ์ต่างๆ สำหรับกิจกรรมชมรม</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนเกียรติบัตร (Certificates) -->
+    <section id="certificates" class="py-16 md:py-24 bg-white border-t border-slate-100">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col items-center text-center mb-16">
+                <div class="p-3 bg-amber-100 text-amber-600 rounded-full mb-4">
+                    <i data-lucide="award" class="w-8 h-8"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">เกียรติบัตรและรางวัล</h2>
+                <div class="w-20 h-1 bg-amber-500 rounded-full mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- เกียรติบัตรที่ 1 -->
+                <div class="group cursor-pointer">
+                    <div class="bg-slate-50 rounded-2xl p-2 border border-slate-200 hover:border-amber-300 transition-colors shadow-sm hover:shadow-md">
+                        <div class="overflow-hidden rounded-xl relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&q=80&w=600&h=400" 
+                                alt="รางวัลชนะเลิศ การแข่งขันเขียนโปรแกรม" 
+                                class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <!-- ป้ายกำกับปี -->
+                            <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-amber-600 shadow-sm">
+                                2024
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-slate-800">รางวัลชนะเลิศ การแข่งขันเขียนโปรแกรม</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- เกียรติบัตรที่ 2 -->
+                <div class="group cursor-pointer">
+                    <div class="bg-slate-50 rounded-2xl p-2 border border-slate-200 hover:border-amber-300 transition-colors shadow-sm hover:shadow-md">
+                        <div class="overflow-hidden rounded-xl relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=600&h=400" 
+                                alt="ผ่านการอบรมค่ายวิชาการระดับชาติ" 
+                                class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <!-- ป้ายกำกับปี -->
+                            <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-amber-600 shadow-sm">
+                                2023
+                            </div>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-slate-800">ผ่านการอบรมค่ายวิชาการระดับชาติ</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนติดต่อ (Contact & Footer) -->
+    <footer id="contact" class="bg-slate-900 pt-16 pb-8 text-slate-300">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-white mb-4">ติดต่อฉัน</h2>
+                    <p class="text-slate-400">หากคุณสนใจในผลงานหรือต้องการพูดคุย สามารถติดต่อได้ตามช่องทางด้านล่างนี้ครับ/ค่ะ</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+                    <!-- กล่องเบอร์โทรศัพท์ -->
+                    <a href="tel:0812345678" class="flex items-center gap-4 p-6 bg-slate-800 rounded-2xl hover:bg-slate-700 transition-colors border border-slate-700 hover:border-slate-600 group">
+                        <div class="p-4 bg-indigo-500/10 text-indigo-400 rounded-full group-hover:bg-indigo-500 group-hover:text-white transition-colors">
+                            <i data-lucide="phone" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-400 mb-1">เบอร์โทรศัพท์</p>
+                            <p class="text-lg font-semibold text-white">081-234-5678</p>
+                        </div>
+                    </a>
+
+                    <!-- กล่องอีเมล -->
+                    <a href="mailto:your.email@example.com" class="flex items-center gap-4 p-6 bg-slate-800 rounded-2xl hover:bg-slate-700 transition-colors border border-slate-700 hover:border-slate-600 group">
+                        <div class="p-4 bg-blue-500/10 text-blue-400 rounded-full group-hover:bg-blue-500 group-hover:text-white transition-colors">
+                            <i data-lucide="mail" class="w-6 h-6"></i>
+                        </div>
+                        <div class="overflow-hidden">
+                            <p class="text-sm text-slate-400 mb-1">อีเมล</p>
+                            <p class="text-lg font-semibold text-white truncate">your.email@example.com</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <p class="text-slate-500 text-sm">
+                        © <span id="current-year"></span> กฤตธี ไชยแก้ว. All rights reserved.
+                    </p>
+                    
+                    <!-- โซเชียลมีเดียอื่นๆ -->
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-500 hover:text-white transition-colors">
+                            <i data-lucide="github" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-slate-500 hover:text-white transition-colors">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- สคริปต์สำหรับการทำงานของหน้าเว็บ -->
+    <script>
+        // เริ่มต้นการทำงานของ Lucide Icons
+        lucide.createIcons();
+        
+        // อัปเดตปีปัจจุบันใน Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
